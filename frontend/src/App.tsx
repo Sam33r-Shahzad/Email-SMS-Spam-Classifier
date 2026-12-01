@@ -135,11 +135,7 @@ function App() {
 
       <footer className="border-t border-rule">
         <div className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-6 text-sm text-slate sm:px-6">
-          <p>
-            The model was trained on short SMS-style messages, so long or formal emails may be misclassified. Use the
-            result as a guide, not a final decision.
-          </p>
-          <p>Naive Bayes classifier with TF-IDF features. Messages are checked by your local server and are not saved by it.</p>
+         
         </div>
       </footer>
     </div>
